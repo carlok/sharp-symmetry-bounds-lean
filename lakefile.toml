@@ -2,6 +2,10 @@ name = "sharp_symmetry_bounds"
 version = "0.1.0"
 defaultTargets = ["CurveSymmetry", "Challenge", "Solution"]
 
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"
